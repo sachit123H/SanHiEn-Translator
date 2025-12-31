@@ -76,7 +76,7 @@ class SanskritDataset(Dataset):
 dataset = SanskritDataset("data/dummy_data.csv", tokenizer)
 
 # 4. INITIALIZE MODEL
-# We use a standard Transformer architecture [cite: 100]
+# We use a standard Transformer architecture
 # We resize embeddings because we added special tokens (<2HI>, <2EN>)
 model = EncoderDecoderModel.from_encoder_decoder_pretrained(MODEL_NAME, MODEL_NAME)
 model.config.decoder_start_token_id = tokenizer.bos_token_id
